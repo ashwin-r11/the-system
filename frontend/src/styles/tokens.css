@@ -1,0 +1,82 @@
+/* Design tokens: design/STYLE_GUIDE.md §3 (sampled from design/mockups/status-window-target.webp). */
+:root {
+  --bg: #091a12;
+  --panel: #0b1c14;
+  --tile: #10241a;
+  --well: #06120c;
+  --nav-active: #1b4329;
+  --line: #2b4e37;
+  --frame: #427d54;
+  --frame-hi: #5cc578;
+  --text: #a3d4b0;
+  --text-2: #7fa88b;
+  --text-muted: #557a61;
+  --phosphor: #91e5b5;
+  --on-active: #c8f5d3;
+  --glow: rgba(145, 229, 181, 0.3);
+  --xp: #5cc578;
+  --hp: #ca6f5f;
+  --mp: #579cbd;
+  --gold: #d8c06e;
+  --warning: #d9b25e;
+  --debuff: #c79a9a;
+  --stat-str: #e3a27a;
+  --stat-agi: #e6dc9a;
+  --stat-vit: #80da96;
+  --stat-int: #77b5cc;
+  --stat-foc: #a88dcb;
+  --stat-cha: #e1b0b4;
+  --rarity-common: #8fa596;
+  --rarity-rare: #6daeca;
+  --rarity-epic: #a97ccb;
+  --rarity-legendary: #ecd17d;
+  --rank-e: #c08e52;
+  --rank-d: #4fc9be;
+  --rank-c: #6e95e8;
+  --rank-b: #b479e0;
+  --rank-a: #e86a72;
+  --rank-s: #f2d06a;
+  --paper: #d5d6bf;
+  --paper-edge: #b9bba5;
+  --ink: #1a2016;
+  --ink-rare: #104e65;
+  --ink-epic: #5a2f86;
+  --ink-legendary: #6e5100;
+  --ink-common: #44523f;
+
+  /* Pixel-font sizes: fallbacks until fx/pixel.ts snaps them to the device pixel ratio (§4.2). */
+  --px-s: 22px;
+  --px-m: 22px;
+  --px-l: 33px;
+  --px-xl: 44px;
+  --px-xxl: 88px;
+  --sprite-scale: 3px;
+  --dur-fast: 180ms;
+  --dur-mid: 360ms;
+  --dur-grand: 900ms;
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-drama: cubic-bezier(0.65, 0, 0.35, 1);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* Comfort mode: dimmer text and accents, no glow or texture, darker parchment (§2). */
+.comfort {
+  --bg: #07140e;
+  --panel: #09170f;
+  --tile: #0d1d15;
+  --well: #050f0a;
+  --nav-active: #163821;
+  --line: #23402d;
+  --frame: #365f45;
+  --frame-hi: #4a9d61;
+  --text: #8db89a;
+  --text-2: #6e937a;
+  --phosphor: #86c79e;
+  --on-active: #aeddbb;
+  --glow: transparent;
+  --paper: #aeaf9b;
+  --paper-edge: #93947f;
+}

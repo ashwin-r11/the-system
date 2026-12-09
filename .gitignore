@@ -1,0 +1,28 @@
+# Personal data: must never enter git history
+/data/
+/vault/
+*.db
+*.db-wal
+*.db-shm
+.env
+
+# Tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+playwright-report/
+test-results/
+*.egg-info/
+
+# local preview config (points at a scratch folder)
+.claude/launch.json
+*.tsbuildinfo
+
+# Personal files kept only on the 'personal' branch
+/.claude/skills/
+/HERO_SYSTEM_BUILD_PROMPT.md
+/design/inspiration/
+/design/mockups/

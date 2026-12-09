@@ -1,0 +1,41 @@
+# Every tunable number in The System. Edit in the app (Settings → Game config); edits are stored
+# as overrides in the database and win over these defaults. Keys are documented for the editor.
+
+hero_curve:
+  awakening_xp: 50          # xp_to_next(0): the Awakening threshold
+  base: 100                 # xp_to_next(L) = round(base * L ** exponent), L >= 1
+  exponent: 1.4
+
+stat_curve:
+  first_level_xp: 20        # stat_xp_to_next(0)
+  base: 40                  # stat_xp_to_next(L) = round(base * L ** exponent), L >= 1
+  exponent: 1.3
+  secondary_share: 0.5      # share of quest XP that also goes to a quest's secondary stat
+
+resources:
+  hp_sleep_target_last: 8.0     # hours: last night's sleep that counts as full
+  hp_sleep_target_avg7: 7.5     # hours: 7-day average that counts as full
+  hp_weight_last: 0.6
+  hp_weight_avg7: 0.4
+  mp_daily_target_min: 105      # deep-work minutes for MP 100 (60 morning + 45 evening)
+  hp_low_threshold: 40
+
+rewards:
+  crystals_per_level: 5         # Crystals granted per level reached
+  chests_per_level: 1           # loot chests per level (loot arrives in Phase 2)
+
+caps:
+  manual_xp_per_day: 50         # custom/manual XP cap per IST day
+  rest_side_quest_xp: 0         # side quests that fail the stacking test
+
+multiplier:
+  min: 0.8
+  max: 1.2
+
+streaks:
+  hero_day_threshold: 0.7       # share of dailies done for a day to count toward the hero streak
+  freeze_every_days: 7
+  freeze_max: 3
+
+quick_log:
+  default_training_minutes: 45

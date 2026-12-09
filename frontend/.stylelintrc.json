@@ -1,0 +1,33 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "plugins": ["stylelint-no-unsupported-browser-features"],
+  "rules": {
+    "plugin/no-unsupported-browser-features": [true, {
+      "severity": "error",
+      "ignore": ["css-touch-action", "css-backdrop-filter", "css-clip-path", "css-text-indent", "css-resize"],
+      "ignorePartialSupport": true
+    }],
+    "at-rule-no-unknown": [true, { "ignoreAtRules": ["tailwind", "apply", "layer", "config"] }],
+    "at-rule-no-deprecated": null,
+    "import-notation": null,
+    "selector-class-pattern": null,
+    "custom-property-pattern": null,
+    "keyframes-name-pattern": null,
+    "no-descending-specificity": null,
+    "color-function-notation": null,
+    "color-function-alias-notation": null,
+    "alpha-value-notation": null,
+    "value-keyword-case": null,
+    "declaration-empty-line-before": null,
+    "comment-empty-line-before": null,
+    "property-no-vendor-prefix": null,
+    "media-feature-range-notation": "prefix",
+    "declaration-block-no-redundant-longhand-properties": null,
+    "font-family-name-quotes": null,
+    "selector-not-notation": "simple",
+    "rule-empty-line-before": null,
+    "comment-whitespace-inside": null,
+    "shorthand-property-no-redundant-values": null,
+    "number-max-precision": null
+  }
+}
